@@ -159,9 +159,9 @@ def generate_markdown(metadata_list, markdown_file):
         else:
             tag += " • ⚪ all baseline original"
 
-        lines.append(f"## {title}")
+        lines.append("## " + title)
         lines.append(f"*{tag}*\n")
-        lines.append("| Filename | Status | Original Audio | Remastered Audio (New) |")
+        lines.append("| Filename | Status | Original&nbsp;Audio | Remastered&nbsp;Audio&nbsp;(New) |")
         lines.append("| :--- | :---: | :--- | :--- |")
 
         for k in keys:
@@ -170,24 +170,24 @@ def generate_markdown(metadata_list, markdown_file):
             n = new_map.get(k)
 
             o_dur = o.get("duration_formatted", "—") if o else "—"
-            o_br = f"{o['bitrate_kbps']} kbps" if (o and o.get("bitrate_kbps")) else "—"
+            o_br = f"{o['bitrate_kbps']}&nbsp;kbps" if (o and o.get("bitrate_kbps")) else "—"
             n_dur = n.get("duration_formatted", "—") if n else "—"
-            n_br = f"{n['bitrate_kbps']} kbps" if (n and n.get("bitrate_kbps")) else "—"
+            n_br = f"{n['bitrate_kbps']}&nbsp;kbps" if (n and n.get("bitrate_kbps")) else "—"
 
-            o_play = f"[▶️]({urllib.parse.quote(o['path'], safe='/')}?raw=true) " if o else ""
-            n_play = f"[▶️]({urllib.parse.quote(n['path'], safe='/')}?raw=true) " if n else ""
+            o_play = f"[▶️]({urllib.parse.quote(o['path'], safe='/')}?raw=true)&nbsp;" if o else ""
+            n_play = f"[▶️]({urllib.parse.quote(n['path'], safe='/')}?raw=true)&nbsp;" if n else ""
 
             if n and o:
-                status = "🟢 Both"
-                orig_col = f"{o_play}{o_dur} · {o_br}"
-                new_col = f"{n_play}{n_dur} · {n_br}"
+                status = "🟢&nbsp;Both"
+                orig_col = f"{o_play}{o_dur}&nbsp;·&nbsp;{o_br}"
+                new_col = f"{n_play}{n_dur}&nbsp;·&nbsp;{n_br}"
             elif n:
-                status = "🔵 New Only"
+                status = "🔵&nbsp;New&nbsp;Only"
                 orig_col = "—"
-                new_col = f"{n_play}{n_dur} · {n_br}"
+                new_col = f"{n_play}{n_dur}&nbsp;·&nbsp;{n_br}"
             else:
-                status = "⚪ Original"
-                orig_col = f"{o_play}{o_dur} · {o_br}"
+                status = "⚪&nbsp;Original"
+                orig_col = f"{o_play}{o_dur}&nbsp;·&nbsp;{o_br}"
                 new_col = "—"
 
             lines.append(f"| `{fn}` | {status} | {orig_col} | {new_col} |")
