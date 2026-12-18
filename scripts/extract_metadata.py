@@ -2,7 +2,9 @@ import os
 import sys
 import json
 import struct
+import re
 from pathlib import Path
+from collections import defaultdict
 
 def parse_ogg_vorbis(file_path):
     """
@@ -14,12 +16,10 @@ def parse_ogg_vorbis(file_path):
     """
     try:
         with open(file_path, 'rb') as f:
-            # First page must start with 'OggS' and contain Vorbis identification packet
             header = f.read(27)
             if len(header) < 27 or header[:4] != b'OggS':
                 return {"error": "Invalid Ogg header"}
 
-            # Unpack Ogg header: magic(4), version(1), header_type(1), granule(8), serial(4), seq(4), crc(4), segments(1)
             _, _, _, stream_serial, seq, crc, segments = struct.unpack('<BBQIIIB', header[4:])
             table = f.read(segments)
             body = f.read(sum(table))
@@ -27,24 +27,13 @@ def parse_ogg_vorbis(file_path):
             if len(body) < 29 or body[1:7] != b'vorbis':
                 return {"error": "Not a Vorbis audio stream"}
 
-            # Vorbis Identification Header layout:
-            # 1 byte packet type (0x01)
-            # 6 bytes "vorbis"
-            # 4 bytes vorbis_version
-            # 1 byte audio_channels
-            # 4 bytes audio_sample_rate
-            # 4 bytes bitrate_maximum
-            # 4 bytes bitrate_nominal
-            # 4 bytes bitrate_minimum
             channels = body[11]
             rate = struct.unpack('<I', body[12:16])[0]
             nom_br = struct.unpack('<I', body[20:24])[0]
 
-            # Find the last page matching the stream serial to get the final granule position (total samples)
             f.seek(0, 2)
             file_size = f.tell()
 
-            # Search backwards for Ogg pages (up to 128KB from end of file)
             search_size = min(file_size, 131072)
             f.seek(file_size - search_size)
             tail = f.read(search_size)
@@ -59,10 +48,8 @@ def parse_ogg_vorbis(file_path):
                 page = tail[pos:]
                 if len(page) >= 27:
                     p_serial = struct.unpack('<I', page[14:18])[0]
-                    # Check if page belongs to the same stream serial
                     if p_serial == stream_serial:
                         p_granule = struct.unpack('<q', page[6:14])[0]
-                        # Granule position of -1 means page contains no packet finish
                         if p_granule > 0:
                             last_granule = p_granule
                             break
@@ -71,7 +58,6 @@ def parse_ogg_vorbis(file_path):
 
             effective_bitrate = nom_br
             if effective_bitrate == 0 and duration > 0:
-                # Estimate average bitrate from file size
                 effective_bitrate = int((file_size * 8) / duration)
 
             return {
@@ -95,7 +81,123 @@ def get_audio_metadata(file_path):
     base_info.update(info)
     return base_info
 
-def scan_directories(directories, output_file):
+def generate_markdown(metadata_list, markdown_file):
+    """
+    Generates AudioFiles.md organized by folder, comparing original and new assets.
+    """
+    # Separate original vs new files by stripping base path up to /opt/game/audio/
+    orig_map = {}
+    new_map = {}
+
+    for item in metadata_list:
+        path = item["path"]
+        if "original/opt/game/audio" in path:
+            rel = path.split("original/opt/game/audio/", 1)[-1]
+            orig_map[rel] = item
+        elif "new/opt/game/audio" in path:
+            rel = path.split("new/opt/game/audio/", 1)[-1]
+            new_map[rel] = item
+
+    all_keys = sorted(set(orig_map.keys()) | set(new_map.keys()))
+
+    # Group by relative folder
+    folders = defaultdict(list)
+    for k in all_keys:
+        parent = str(Path(k).parent)
+        folders[parent].append(k)
+
+    total_both = sum(1 for k in all_keys if k in orig_map and k in new_map)
+    total_orig_only = sum(1 for k in all_keys if k in orig_map and k not in new_map)
+    total_new_only = sum(1 for k in all_keys if k in new_map and k not in orig_map)
+
+    def folder_name(f):
+        return "Root Diagnostic & Service" if f == "." else f
+
+    def folder_anchor(f):
+        clean = folder_name(f).lower()
+        clean = re.sub(r'[^a-z0-9]+', '-', clean).strip('-')
+        return clean
+
+    lines = []
+    lines.append("# Audio Files Index\n")
+    lines.append("A complete catalog of audio assets in the `Pred` pinball sound library.")
+    lines.append("Files in `new/` provide high-fidelity (~500 kbps) remastered overlays for the baseline `original/` assets.\n")
+
+    lines.append("## Overview")
+    lines.append(f"- **Total Unique Tracks:** {len(all_keys)}")
+    lines.append(f"- **Remastered Overlay (in `new/` & `original/`):** {total_both} tracks (🟢 `Both`)")
+    lines.append(f"- **Baseline Only (in `original/`):** {total_orig_only} tracks (⚪ `Original`)")
+    if total_new_only > 0:
+        lines.append(f"- **New Only (in `new/`):** {total_new_only} tracks (🔵 `New Only`)")
+    lines.append("")
+
+    lines.append("### Directory Quick Links")
+    lines.append("| Directory | Tracks | Remastered | Original Only |")
+    lines.append("| :--- | :---: | :---: | :---: |")
+
+    for folder in sorted(folders.keys()):
+        keys = folders[folder]
+        both_count = sum(1 for k in keys if k in orig_map and k in new_map)
+        orig_count = sum(1 for k in keys if k in orig_map and k not in new_map)
+        title = folder_name(folder)
+        anchor = folder_anchor(folder)
+        remaster_badge = f"🟢 **{both_count}**" if both_count > 0 else "—"
+        lines.append(f"| [{title}](#{anchor}) | {len(keys)} | {remaster_badge} | {orig_count} |")
+
+    lines.append("\n---\n")
+
+    for folder in sorted(folders.keys()):
+        keys = folders[folder]
+        title = folder_name(folder)
+        both_count = sum(1 for k in keys if k in orig_map and k in new_map)
+        orig_count = sum(1 for k in keys if k in orig_map and k not in new_map)
+
+        tag = f"{len(keys)} tracks"
+        if both_count > 0:
+            tag += f" • 🟢 {both_count} remastered • ⚪ {orig_count} original only"
+        else:
+            tag += " • ⚪ all baseline original"
+
+        lines.append(f"## {title}")
+        lines.append(f"*{tag}*\n")
+        lines.append("| Filename | Status | Original Audio | Remastered Audio (New) |")
+        lines.append("| :--- | :---: | :--- | :--- |")
+
+        for k in keys:
+            fn = Path(k).name
+            o = orig_map.get(k)
+            n = new_map.get(k)
+
+            o_dur = o.get("duration_formatted", "—") if o else "—"
+            o_br = f"{o['bitrate_kbps']} kbps" if (o and o.get("bitrate_kbps")) else "—"
+            n_dur = n.get("duration_formatted", "—") if n else "—"
+            n_br = f"{n['bitrate_kbps']} kbps" if (n and n.get("bitrate_kbps")) else "—"
+
+            if n and o:
+                status = "🟢 Both"
+                orig_col = f"{o_dur} · {o_br}"
+                new_col = f"{n_dur} · {n_br}"
+            elif n:
+                status = "🔵 New Only"
+                orig_col = "—"
+                new_col = f"{n_dur} · {n_br}"
+            else:
+                status = "⚪ Original"
+                orig_col = f"{o_dur} · {o_br}"
+                new_col = "—"
+
+            lines.append(f"| `{fn}` | {status} | {orig_col} | {new_col} |")
+
+        lines.append("")
+
+    output_path = Path(markdown_file)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+
+    print(f"Saved markdown catalog to: {markdown_file}")
+
+def scan_directories(directories, json_output, markdown_output):
     metadata_list = []
     repo_root = Path.cwd()
 
@@ -116,20 +218,22 @@ def scan_directories(directories, output_file):
             metadata["path"] = str(rel_path)
             metadata_list.append(metadata)
 
-    output_path = Path(output_file)
-    output_path.parent.mkdir(parents=True, exist_ok=True)
+    if json_output:
+        json_path = Path(json_output)
+        json_path.parent.mkdir(parents=True, exist_ok=True)
+        with open(json_path, "w", encoding="utf-8") as f:
+            json.dump(metadata_list, f, indent=2)
+        print(f"Saved metadata JSON for {len(metadata_list)} files to: {json_output}")
 
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(metadata_list, f, indent=2)
-
-    print(f"Successfully processed {len(metadata_list)} files.")
-    print(f"Saved metadata to: {output_file}")
+    if markdown_output:
+        generate_markdown(metadata_list, markdown_output)
 
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description="Extract OGG Vorbis metadata across audio folders.")
-    parser.add_argument("--output", default="data/metadata.json", help="Path to output JSON file")
+    parser.add_argument("--json", default="data/metadata.json", help="Path to output JSON file")
+    parser.add_argument("--markdown", default="AudioFiles.md", help="Path to output Markdown file")
     parser.add_argument("--dirs", nargs="+", default=["new", "original"], help="Directories to scan")
     args = parser.parse_args()
 
-    scan_directories(args.dirs, args.output)
+    scan_directories(args.dirs, args.json, args.markdown)
