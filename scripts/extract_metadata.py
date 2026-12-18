@@ -161,7 +161,7 @@ def generate_markdown(metadata_list, markdown_file):
 
         lines.append("## " + title)
         lines.append(f"*{tag}*\n")
-        lines.append("| Filename | Status | Original&nbsp;Audio | Remastered&nbsp;Audio&nbsp;(New) |")
+        lines.append("| Filename | Status | <nobr>Original Audio</nobr> | <nobr>Remastered Audio (New)</nobr> |")
         lines.append("| :--- | :---: | :--- | :--- |")
 
         for k in keys:
@@ -178,16 +178,16 @@ def generate_markdown(metadata_list, markdown_file):
             n_play = f"[▶️]({urllib.parse.quote(n['path'], safe='/')}?raw=true)&nbsp;" if n else ""
 
             if n and o:
-                status = "🟢&nbsp;Both"
-                orig_col = f"{o_play}{o_dur}&nbsp;·&nbsp;{o_br}"
-                new_col = f"{n_play}{n_dur}&nbsp;·&nbsp;{n_br}"
+                status = "<nobr>🟢&nbsp;Both</nobr>"
+                orig_col = f"<nobr>{o_play}{o_dur}&nbsp;·&nbsp;{o_br}</nobr>"
+                new_col = f"<nobr>{n_play}{n_dur}&nbsp;·&nbsp;{n_br}</nobr>"
             elif n:
-                status = "🔵&nbsp;New&nbsp;Only"
+                status = "<nobr>🔵&nbsp;New&nbsp;Only</nobr>"
                 orig_col = "—"
-                new_col = f"{n_play}{n_dur}&nbsp;·&nbsp;{n_br}"
+                new_col = f"<nobr>{n_play}{n_dur}&nbsp;·&nbsp;{n_br}</nobr>"
             else:
-                status = "⚪&nbsp;Original"
-                orig_col = f"{o_play}{o_dur}&nbsp;·&nbsp;{o_br}"
+                status = "<nobr>⚪&nbsp;Original</nobr>"
+                orig_col = f"<nobr>{o_play}{o_dur}&nbsp;·&nbsp;{o_br}</nobr>"
                 new_col = "—"
 
             lines.append(f"| `{fn}` | {status} | {orig_col} | {new_col} |")
