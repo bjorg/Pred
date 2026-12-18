@@ -3,6 +3,7 @@ import sys
 import json
 import struct
 import re
+import urllib.parse
 from pathlib import Path
 from collections import defaultdict
 
@@ -173,17 +174,20 @@ def generate_markdown(metadata_list, markdown_file):
             n_dur = n.get("duration_formatted", "—") if n else "—"
             n_br = f"{n['bitrate_kbps']} kbps" if (n and n.get("bitrate_kbps")) else "—"
 
+            o_play = f"[▶️]({urllib.parse.quote(o['path'], safe='/')}?raw=true) " if o else ""
+            n_play = f"[▶️]({urllib.parse.quote(n['path'], safe='/')}?raw=true) " if n else ""
+
             if n and o:
                 status = "🟢 Both"
-                orig_col = f"{o_dur} · {o_br}"
-                new_col = f"{n_dur} · {n_br}"
+                orig_col = f"{o_play}{o_dur} · {o_br}"
+                new_col = f"{n_play}{n_dur} · {n_br}"
             elif n:
                 status = "🔵 New Only"
                 orig_col = "—"
-                new_col = f"{n_dur} · {n_br}"
+                new_col = f"{n_play}{n_dur} · {n_br}"
             else:
                 status = "⚪ Original"
-                orig_col = f"{o_dur} · {o_br}"
+                orig_col = f"{o_play}{o_dur} · {o_br}"
                 new_col = "—"
 
             lines.append(f"| `{fn}` | {status} | {orig_col} | {new_col} |")
