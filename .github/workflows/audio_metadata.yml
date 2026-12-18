@@ -1,0 +1,43 @@
+name: Extract Audio Metadata
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'new/**'
+      - 'original/**'
+      - 'scripts/**'
+      - '.github/workflows/audio_metadata.yml'
+  workflow_dispatch:
+
+jobs:
+  extract-metadata:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Extract metadata
+        run: |
+          python scripts/extract_metadata.py --output data/metadata.json
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/metadata.json
+          if git diff --staged --quiet; then
+            echo "No changes in audio metadata."
+          else
+            git commit -m "chore: update audio metadata [skip ci]"
+            git push
+          fi
