@@ -100,11 +100,17 @@ def test_app_js_logic():
     assert "14 * 24 * 60 * 60 * 1000" in js or "1209600000" in js, "app.js must use 14-day expiry"
     assert "isGitHubAuthConfirmed" in js, "app.js must check 14-day GitHub auth confirmation"
     assert "GITHUB_BRANCH = 'github-app'" in js or "GITHUB_BRANCH = \"github-app\"" in js, "app.js must target github-app branch"
+    assert "audio-exclude" in js, "app.js must use audio-exclude label for exclusions"
     assert "handleExcludeAction" in js, "app.js must implement handleExcludeAction"
     assert "handleUndoExclusionAction" in js, "app.js must implement handleUndoExclusionAction"
     assert "handleAddNoteAction" in js, "app.js must implement handleAddNoteAction"
     assert "markNoteAsSeen" in js, "app.js must implement markNoteAsSeen"
-    print("  ✓ app.js implementation logic and state management verified.")
+
+    with open("scripts/extract_issues.py", "r", encoding="utf-8") as f:
+        extract_code = f.read()
+    assert "audio-exclude" in extract_code, "extract_issues.py must extract audio-exclude issues"
+    assert "exclusions.json" in extract_code, "extract_issues.py must compile exclusions.json"
+    print("  ✓ app.js and extract_issues.py issue-based exclusion logic verified.")
 
 def test_design_doc_requirements():
     print("[6/6] Checking Design.md requirements...")

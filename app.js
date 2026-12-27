@@ -1,6 +1,6 @@
 /**
  * Audio Remastering Manager
- * Core Application Logic with State Management & GitHub Integration
+ * Core Application Logic with State Management & GitHub Issues Integration
  */
 
 (function () {
@@ -228,15 +228,24 @@
       }
 
       // Check for matching issues by relative path or filename
-      const trackIssues = issuesMap.get(rel) || issuesMap.get(filename) || [];
+      const allTrackIssues = issuesMap.get(rel) || issuesMap.get(filename) || [];
+
+      // Separate feedback issues from exclude issues
+      const feedbackIssues = allTrackIssues.filter(i => i.type !== 'exclude' && !i.title.toLowerCase().startsWith('exclude:'));
+      const excludeIssues = allTrackIssues.filter(i => i.type === 'exclude' || i.title.toLowerCase().startsWith('exclude:'));
+
+      // Check if there is an active open exclusion issue or if present in exclusions.json
+      const openExclusionIssue = excludeIssues.find(i => i.state === 'open') || null;
+      const isExcluded = openExclusionIssue !== null || exclusionsSet.has(rel) || exclusionsSet.has(filename);
 
       folders.get(folder).push({
         filename,
         relPath: rel,
         orig: origMap.get(rel) || null,
         remaster: newMap.get(rel) || null,
-        isExcluded: exclusionsSet.has(rel) || exclusionsSet.has(filename),
-        issues: trackIssues
+        isExcluded,
+        exclusionIssue: openExclusionIssue || excludeIssues[0] || null,
+        issues: feedbackIssues
       });
     }
 
@@ -249,11 +258,14 @@
     let totalRemastered = 0;
     let totalExcluded = 0;
 
-    for (const rel of allKeys) {
-      if (newMap.has(rel)) {
-        totalRemastered++;
-      } else if (exclusionsSet.has(rel) || exclusionsSet.has(rel.split('/').pop())) {
-        totalExcluded++;
+    for (const folder of sortedFolders) {
+      const items = folders.get(folder);
+      for (const item of items) {
+        if (item.remaster !== null) {
+          totalRemastered++;
+        } else if (item.isExcluded) {
+          totalExcluded++;
+        }
       }
     }
 
@@ -422,7 +434,7 @@
           `;
         }
 
-        // Remaster column with Exclusion & Undo logic
+        // Remaster column with GitHub Issues-Based Exclusion & Undo logic
         let remasterCell = '';
         if (item.remaster) {
           const dur = item.remaster.duration_formatted || `${item.remaster.duration_seconds || 0}s`;
@@ -443,10 +455,11 @@
             </div>
           `;
         } else if (item.isExcluded) {
+          const issueUrl = item.exclusionIssue ? item.exclusionIssue.url : `https://github.com/${GITHUB_REPO}/issues?q=${encodeURIComponent('is:issue is:open label:audio-exclude "' + item.relPath + '"')}`;
           remasterCell = `
             <div class="meta-content">
               <span class="badge-retained" title="Original file marked as Excluded">🛡️ Original Retained</span>
-              <button class="action-btn undo-btn" data-action="undo-exclusion" data-track="${item.relPath}" title="Undo Excluded: Open PR to remove from exclusions">
+              <button class="action-btn undo-btn" data-action="undo-exclusion" data-track="${item.relPath}" data-url="${issueUrl}" title="Undo Exclude: Close this issue on GitHub to reopen for remastering">
                 Undo
               </button>
             </div>
@@ -455,7 +468,7 @@
           remasterCell = `
             <div class="meta-content">
               <span class="empty-cell">—</span>
-              <button class="action-btn exclude-btn" data-action="exclude" data-track="${item.relPath}" title="Mark as Excluded: Open PR to retain original audio">
+              <button class="action-btn exclude-btn" data-action="exclude" data-track="${item.relPath}" data-filename="${item.filename}" title="Mark as Excluded: Open a GitHub issue to retain original audio">
                 Exclude
               </button>
             </div>
@@ -573,11 +586,13 @@
         if (action === 'exclude') {
           e.preventDefault();
           const track = el.getAttribute('data-track');
-          handleExcludeAction(track);
+          const filename = el.getAttribute('data-filename');
+          handleExcludeAction(track, filename);
         } else if (action === 'undo-exclusion') {
           e.preventDefault();
           const track = el.getAttribute('data-track');
-          handleUndoExclusionAction(track);
+          const url = el.getAttribute('data-url');
+          handleUndoExclusionAction(track, url);
         } else if (action === 'add-note') {
           e.preventDefault();
           const track = el.getAttribute('data-track');
@@ -597,26 +612,28 @@
   /**
    * Action Handlers with 14-Day Login Confirmation Cadence
    */
-  function handleExcludeAction(track) {
-    requireGitHubAuth('submitting a Pull Request to mark this file as Excluded', () => {
-      // Guide user to add track to exclusions.json on GitHub
-      const editUrl = `https://github.com/${GITHUB_REPO}/edit/${GITHUB_BRANCH}/data/exclusions.json`;
-      const prInstruction = `Add "${track}" to data/exclusions.json to mark it as Excluded.`;
-
-      try {
-        navigator.clipboard.writeText(`"${track}"`);
-      } catch (err) {}
-
-      window.open(editUrl, '_blank', 'noopener,noreferrer');
-      alert(`Opening GitHub to edit data/exclusions.json.\n\nTrack path: "${track}" (copied to clipboard).\n\nAdd this track to the JSON array and propose your pull request!`);
+  function handleExcludeAction(track, filename) {
+    requireGitHubAuth('opening a GitHub issue to mark this file as Excluded', () => {
+      const title = encodeURIComponent(`Exclude: [${track}]`);
+      const labels = encodeURIComponent('audio-exclude');
+      const body = encodeURIComponent(
+        `### Exclude from Remastering\n` +
+        `- **Track:** \`${track}\`\n` +
+        `- **Filename:** \`${filename || track.split('/').pop()}\`\n\n` +
+        `### Rationale:\n` +
+        `Original audio file quality is sufficient and no remaster is needed.\n\n` +
+        `*(Closing this issue will automatically reopen the track for remastering.)*`
+      );
+      const url = `https://github.com/${GITHUB_REPO}/issues/new?title=${title}&labels=${labels}&body=${body}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
     });
   }
 
-  function handleUndoExclusionAction(track) {
-    requireGitHubAuth('submitting a Pull Request to remove this file from exclusions', () => {
-      const editUrl = `https://github.com/${GITHUB_REPO}/edit/${GITHUB_BRANCH}/data/exclusions.json`;
-      window.open(editUrl, '_blank', 'noopener,noreferrer');
-      alert(`Opening GitHub to edit data/exclusions.json.\n\nRemove "${track}" from the array and propose your pull request to reopen this track for remastering.`);
+  function handleUndoExclusionAction(track, issueUrl) {
+    requireGitHubAuth('closing the exclusion issue on GitHub', () => {
+      const url = issueUrl || `https://github.com/${GITHUB_REPO}/issues?q=${encodeURIComponent('is:issue is:open label:audio-exclude "' + track + '"')}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+      alert(`Opening the GitHub issue for "${track}".\n\nTo undo the exclusion and reopen this track for remastering, simply click "Close issue" on GitHub!`);
     });
   }
 

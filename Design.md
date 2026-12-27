@@ -38,13 +38,13 @@ The metadata is automatically refreshed via GitHub Action whenever new audio fil
 
 The application manages two types of extended state using a combination of GitHub and local browser storage. Because this is a static site, actions that modify global state require the user to interact with GitHub.
 
-**Authentication Reminder:** Before making the "Exclude" or "Add Note" actions available, the UI prompts the user to confirm they are logged into GitHub, as these actions rely on opening GitHub pull requests or issues. This confirmation is remembered in local browser storage with a timestamp and is only required as often as GitHub expires their standard login session cookie (14 days). During this 14-day window, the user is not prompted again.
+**Authentication Reminder:** Before making the "Exclude" or "Add Note" actions available, the UI prompts the user to confirm they are logged into GitHub, as these actions rely on opening GitHub issues. This confirmation is remembered in local browser storage with a timestamp and is only required as often as GitHub expires their standard login session cookie (14 days). During this 14-day window, the user is not prompted again.
 
 ### 1. "Excluded" (Exclusions)
 Users can mark an original file as "Excluded" to indicate it does not need a remaster.
-*   **Storage:** This global state is stored in a static file (e.g., `data/exclusions.json`).
-*   **Action:** Clicking a "Exclude" button in the app opens a new browser tab with a pre-filled GitHub Pull Request to add the file to the exclusions list.
-*   **Undo Action:** The UI must provide a way to undo this action, allowing the user to open a PR to remove the file from the exclusions list if they change their mind.
+*   **Action:** Clicking an "Exclude" button in the app opens a new browser tab with a pre-filled GitHub Issue titled `Exclude: [relPath]` and labeled `audio-exclude`.
+*   **Undo Action:** The UI links directly to the open exclusion issue on GitHub. Closing the issue undoes the exclusion, reopening the track for remastering.
+*   **Global State (Action-Baked):** A GitHub Action periodically extracts all open issues with the `audio-exclude` label and compiles them directly into `data/exclusions.json`. Casual users never edit JSON files or create pull requests manually.
 *   **Display:** Excluded files display a badge (e.g., "Original Retained") in the Remaster column instead of an empty indicator, and they count toward the total completion progress in the overview.
 
 ### 2. Audio Notes & Feedback

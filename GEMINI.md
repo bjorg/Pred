@@ -173,3 +173,10 @@ def check_ogg(path):
 - All audio assets are stored as binary Ogg files.
 - When committing changes, avoid unnecessary git churn by only staging files that were intentionally modified or added.
 - Never recompress or alter sample rates without explicit instruction, as pinball playback engines expect 44.1 kHz stereo Vorbis streams.
+
+### 5.5. Audio Remastering Catalog & Web Application Terminology
+- Baseline audio tracks that do not require remastering (original file is retained) are designated as **`Excluded`**.
+- Exclusions are managed via GitHub Issues with the label **`audio-exclude`** (title `Exclude: [track]`), which a GitHub Action compiles into `data/exclusions.json`. Closing the issue reopens the track for remastering.
+- The user action in the web UI to mark a track as not needing remastering is **`Exclude`** (which opens a pre-filled `audio-exclude` GitHub issue), and **`Undo`** links directly to close the issue.
+- Audio notes and feedback are managed via GitHub Issues with the `audio-feedback` label, compiled into `data/issues.json`.
+- The application targets deployment on the `github-app` branch.
