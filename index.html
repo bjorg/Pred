@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio Remastering Manager · Pred Pinball</title>
+  <meta name="description" content="Manage and compare incremental remastering of .ogg audio files for the Pred pinball machine.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-top">
+        <div class="app-title-group">
+          <h1>
+            <span>🎯 Audio Remastering Manager</span>
+            <span class="badge-tag tag-brand">Predator Pinball</span>
+          </h1>
+          <p>Incremental audio remastering catalog &amp; in-browser comparison tool</p>
+        </div>
+        <div id="auth-status-chip" class="auth-chip" title="GitHub Login Confirmation Status">
+          <span id="auth-dot" class="auth-dot"></span>
+          <span id="auth-status-text">GitHub: Login Not Confirmed</span>
+          <button id="auth-recheck-btn" class="auth-recheck-btn">Confirm Login</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Top Overview & Navigation -->
+    <div id="overview-container">
+      <div class="loading-box">
+        <div class="spinner"></div>
+        <p>Loading audio catalog &amp; metadata...</p>
+      </div>
+    </div>
+
+    <!-- Controls Toolbar -->
+    <div class="toolbar">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search-input" class="search-input" placeholder="Search by filename or folder..." aria-label="Search files">
+      </div>
+
+      <div class="toolbar-actions">
+        <button id="btn-expand-all" class="btn-secondary" title="Expand all sections">
+          Expand All
+        </button>
+        <button id="btn-collapse-all" class="btn-secondary" title="Collapse all sections">
+          Collapse All
+        </button>
+      </div>
+    </div>
+
+    <!-- Audio Folder Sections & Tables -->
+    <main id="sections-container">
+      <div class="loading-box">
+        <div class="spinner"></div>
+        <p>Organizing audio sections...</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Active Playback Mini HUD -->
+  <div id="mini-player-bar" class="mini-player-bar" role="status" aria-live="polite">
+    <span id="mini-player-badge" class="mini-player-badge"></span>
+    <span id="mini-player-title" class="mini-player-title"></span>
+    <button id="mini-player-stop" class="audio-btn is-playing" title="Stop Playback" aria-label="Stop Playback">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+        <path d="M7.86 2h8.28L22 7.86v8.28L16.14 22H7.86L2 16.14V7.86L7.86 2zM16 16V8H8v8h8z"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="btn-back-to-top" class="btn-top" title="Back to top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- GitHub Login Confirmation Modal -->
+  <div id="github-auth-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">GitHub Login Confirmation</h3>
+        <button id="modal-close-btn" class="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>You are about to perform an action on GitHub (<span id="modal-action-desc">submitting feedback or updating file exclusions</span>).</p>
+        <p class="modal-sub">Please make sure you are currently logged into your GitHub account in this browser.</p>
+        <div class="modal-note">
+          ℹ️ Your confirmation will be remembered in this browser for <strong>14 days</strong> (matching GitHub's session cookie duration) so you won't be prompted repeatedly.
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="modal-cancel-btn" class="btn-secondary">Cancel</button>
+        <button id="modal-confirm-btn" class="btn-primary">I am Logged In (Continue)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

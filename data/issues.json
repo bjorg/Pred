@@ -1,0 +1,57 @@
+[
+  {
+    "id": "I_kwDOVvmU4c8AAAABtBzqVw",
+    "number": 5,
+    "title": "Exclude: [Service_Escape.ogg]",
+    "track": "Service_Escape.ogg",
+    "type": "exclude",
+    "state": "open",
+    "updatedAt": "2026-12-27T20:28:23Z",
+    "comments": [],
+    "url": "https://github.com/bjorg/Pred/issues/5"
+  },
+  {
+    "id": "I_kwDOVvmU4c8AAAABs_Mfqg",
+    "number": 4,
+    "title": "Exclude: [Service_Up.ogg]",
+    "track": "Service_Up.ogg",
+    "type": "exclude",
+    "state": "open",
+    "updatedAt": "2026-12-27T17:24:40Z",
+    "comments": [],
+    "url": "https://github.com/bjorg/Pred/issues/4"
+  },
+  {
+    "id": "I_kwDOVvmU4c8AAAABs_MaYg",
+    "number": 3,
+    "title": "Exclude: [Service_Down.ogg]",
+    "track": "Service_Down.ogg",
+    "type": "exclude",
+    "state": "open",
+    "updatedAt": "2026-12-27T17:24:35Z",
+    "comments": [],
+    "url": "https://github.com/bjorg/Pred/issues/3"
+  },
+  {
+    "id": "I_kwDOVvmU4c8AAAABs_MTuA",
+    "number": 2,
+    "title": "Exclude: [Service_Confirm.ogg]",
+    "track": "Service_Confirm.ogg",
+    "type": "exclude",
+    "state": "open",
+    "updatedAt": "2026-12-27T17:24:28Z",
+    "comments": [],
+    "url": "https://github.com/bjorg/Pred/issues/2"
+  },
+  {
+    "id": "I_kwDOVvmU4c8AAAABs_MLJQ",
+    "number": 1,
+    "title": "Exclude: [LeftRightTest.ogg]",
+    "track": "LeftRightTest.ogg",
+    "type": "exclude",
+    "state": "open",
+    "updatedAt": "2026-12-27T17:24:19Z",
+    "comments": [],
+    "url": "https://github.com/bjorg/Pred/issues/1"
+  }
+]

@@ -1,0 +1,67 @@
+name: Release Predator Audio Package (.upd)
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'new/**'
+      - 'original/**'
+      - 'data/allowed-audio.json'
+      - 'scripts/build_upd.py'
+      - '.github/workflows/release_upd.yml'
+  workflow_dispatch:
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build .upd audio package
+        id: build_upd
+        run: |
+          python scripts/build_upd.py \
+            --audio-dir new/opt/game/audio \
+            --allowed data/allowed-audio.json \
+            --output-dir output
+
+      - name: Create GitHub Release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PACKAGE_NAME: ${{ steps.build_upd.outputs.package_name }}
+          TIMESTAMP: ${{ steps.build_upd.outputs.timestamp }}
+          FILE_COUNT: ${{ steps.build_upd.outputs.file_count }}
+          SHA256: ${{ steps.build_upd.outputs.sha256_digest }}
+        run: |
+          TAG="v${TIMESTAMP}"
+          TITLE="Predator Audio Update ${TIMESTAMP}"
+          
+          NOTES=$(cat <<EOF
+          ## 🎯 Predator Pinball Custom Audio Package (.upd)
+
+          - **Package:** \`${PACKAGE_NAME}\`
+          - **Timestamp:** \`${TIMESTAMP}\` (yyyyMMddHHmmss UTC)
+          - **Files Included:** ${FILE_COUNT} remastered audio assets
+          - **SHA-256:** \`${SHA256}\`
+
+          ### Installation Instructions:
+          1. Copy \`${PACKAGE_NAME}\` to the root directory of a FAT32 USB flash drive.
+          2. Insert the USB drive into the pinball cabinet USB port.
+          3. Follow on-screen cabinet prompts to install the update package.
+          EOF
+          )
+
+          gh release create "${TAG}" \
+            output/*.upd output/*.sha256 output/file-list.json \
+            --title "${TITLE}" \
+            --notes "${NOTES}"

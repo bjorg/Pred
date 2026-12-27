@@ -1,0 +1,5273 @@
+{
+  "opt/game/audio/Base SFX/RAVEN_SFX_Spinner_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Plunge_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_Mode_Is_Lit_CO_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_PlungeBall.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Spinner_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Pred_DropDownTargets_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_HandGunShoot_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_BuildModes_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_SniperGunShoot_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_predStandUp_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RampsEnter_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_WithPlungeHold_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampFirstExit_Rand_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Inlane_Dudd.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Ball_Save_TIMER_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_WithPlungeHold_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Plunge_Choice_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_SJP_Is_Lit_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_8.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MedTargets_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_StandUpTargets_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampFirstExit_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_Mode_Is_Lit_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_VUKToMiniGun_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_WithPlungeHold_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampMissionEnter_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_SJP_CO_Count_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampMissionEnter_Rand_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_AddPlayer_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_Mode_Is_Lit_CO_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MedTargets_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_SlingShots_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_AddPlayer_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MiniGunShoot_Original.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_WithPlungeHold_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_Match_No_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_TiltWarning.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_SJP_CO_Count_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MedTargets_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_VUKToMiniGunStart_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Magnet_Capture_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MachineGunShoot_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MiniGunShoot_Mix_2sec.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_Prop_Heli_Turn_Off.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampMissionEnter_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RampsEnter_Rand_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_AttractFlipp_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Bumpers_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_OrbitEnter_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_OrbitEnter_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Spinner_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_VUKToMiniGun_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_AddPlayer_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_9.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_HandGunShoot_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MiniGunShoot_2sec.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Bumpers_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampFirstExit_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_SJP_CO_Count_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_VUKToMiniGunStart_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Plunge_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_VUKToMiniGun_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_SJP_CO_Count_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_BuildModes_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_ShootGunShoot_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_StandUpTargets_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_SJP_Is_Lit_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Plunge_Choice_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_TILT_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Pred_DropDownTargets_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Plunge_Choice_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_predStandUp_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_SniperGunShoot_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_10.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_7.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_VUKToMiniGunStart_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_Mode_Is_Lit_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Inlane.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_SlingShots_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RampsEnter_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampMissionEnter_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MiniGunShoot_Original_3sec.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Magnet_Capture_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Magnet_Capture_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MiniGunShoot.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_StandUpTargets_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RampsEnter_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MiniGunShoot_Original_2sec.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MiniGunShoot_Mix.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Plunge_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_0.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MiniGunShoot_Mix_3sec.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampMissionEnter_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_SJP_Is_Lit_CO_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_BuildModes_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Tilt.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_BuildModes_Rand_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_ScoopEject.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RampsEnter_Rand_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_Mode_Is_Lit_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampFirstExit_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Spinner_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MachineGunShoot_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_OrbitEnter_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_Prop_Heli_SteadyRun_1sec_DelayedStart_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_SniperGunShoot_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_ShootGunShoot_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_KNOCKER.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_OOM_SJP_CO_Count_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_SkillShotSteps.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Pred_DropDownTargets_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Plunge_Choice_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Yautja_CountDown_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_predStandUp_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_BuildModes_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_PlungeHold_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_MedTargets_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_AttractFlipp_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Outlanes.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RampsEnter_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_RightrampFirstExit_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/Raven_Prop_Heli_Start_Up.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_Bumpers_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_Match_Yes_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Base SFX/RAVEN_SFX_SlingShots_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Service_Up.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Attack_JACKPOT_MU_All.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Attack_Count_Down_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Boost_Jackpot_MU_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Attack_SUPER_MU_All.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Boost_Jackpot_MU_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Attack_INTRO_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Attack_BONUS_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Attack_BG_MU_11400_ms.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Boost_Jackpot_MU_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Attack_MEGA_MU_All.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Attack_LIT_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Attack_Count_Down_Steps.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Camp Attack/MB_Camp_Boost_Jackpot_MU_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase3_INTRO_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase3_JACKPOT_ALL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_MODE_TIMEOUT_ALT2_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase3_TIMEOUT_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_MODE_COMPLETE_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_VICTORY_INTRO_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase2_BG_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase3_SUPER_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase1_ALL_JACKPOT_MU_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_MODE_INTRO_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase3_Complete_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_VICTORY_BG_LOOP_MU_3033ms.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_MODE_TIMEOUT_ALT1_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase2_JACKPOT_1-3+6_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_MODE_LIT_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase1_ALL_JACKPOT_MU_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase2_SUPER_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase3_BG_MU_15533ms.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase3_BG_No_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_MODE_LIT_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase1_ALL_BG_MU_13766ms.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Final Combat/FB_Phase2_JACKPOT_4-5_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Raven_MB_Undefined_1_Total.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Mission Commander/MW_ALL_SUPER_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Mission Commander/MW_ALL_JACKPOT_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Mission Commander/MW_MissionC_LIT_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Mission Commander/MW_MissionC_TOTAL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Mission Commander/MW_ALL_BG_LOOP_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Mission Commander/MW_MissionC_INTRO_MU_5746_MS.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_MU_HU_SJP_LOOP.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_MU_INTRO.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_MU_ALL_Locks.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_MU_Complete_BONUS.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_CO_INTRO.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_MU_JACKPOT_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/Raven_MB_GetToTheChopper_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_MU_Lock_LIT.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/PREDATOR_THERMAL_VISION_START.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_MU_SUPER.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/PREDATOR_THERMAL_VISION_LOOP.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_CO_Lock_LIT.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_BG_MU_LOOP_P2A.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Get to the chopper/MB_GTTC_MU_BG_LOOP_P1_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_KILL_1_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_REVIVE_MU_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_KILL_6_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_KILL_2_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_REVIVE_MU_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_KILL_3_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_KILL_5_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_MU_1_BG_3032_ms.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_KILL_4_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_MU_2_BG.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_REVIVE_MU_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_MU_TOTAL.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Hunter/MB_HMB_MU_INTRO.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_LIT_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_COMPLETE_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_Lock_BALL_2_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_SUPER_ALL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_Lock_BALL_1S_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_INTRO_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_JACKPOT_ALL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_Lock_BALL_2S_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_Lock_BALL_1_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Jungle Blast/MB_JB_BG_MU_13804_ms.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Raven_MB_Undefined_1_Loop_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Trophy/OOM_LOOT_BG_LOOP_MU_ALL.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Trophy/OOM_LOOT_JACKPOT_SJP_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Trophy/OOM_LOOT_JACKPOT_ALL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Trophy/OOM_LOOT_COMPLETE_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Multiballs/Trophy/OOM_LOOT_INTRO_MU_2367_MS.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Service_Confirm.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Service_Down.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_HeliLit_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_Drop_Blink_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Instructions_rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_BuildHeli_SFX_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_CO_DROP_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_INTRO_DUMMY_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_BuildHeli_SFX_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_Total_Collected_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_INTRO_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_MU_COMPLETE.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_BuildHeli_SFX_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_BuildHeli_SFX_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_BuildHeli_SFX_7.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_CO_DROP_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_BuildHeli_SFX_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_INTRO_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_Drops_MU_ALL.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_MU_INTRO_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Instructions_rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_INTRO_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_BG_INC_INTRO_LOOP_MU_ALL.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_BG_LOOP_MU_ALL.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_CO_DROP_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_CO_DROP_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_BuildHeli_SFX_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Assignment/TA_Mode_MU_TIMEOUT.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_3_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_3_MU_Total.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_5_MU_Total.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_1_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_Mode_INTRO_CO_rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_Instructions_rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_Mode_INTRO_CO_rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_MODE_BG_1_MU_10000_ms.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_Mode_INTRO_CO_rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_Instructions_rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_MODE_ESCAPED_ALL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_MODE_COMPLETE_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_MODE_INTRO_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_MODE_BG_2_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/The_Hostage/HO_MODE_CAUGHT_ALL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P1_SHOT_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P3_SHOT_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_MU_Stage_Prog_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P2_SHOT_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P2_SHOT_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P1_SHOT_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_BG_MU_11266_ms.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_MU_Stage_Prog_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P1_SHOT_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P2_SHOT_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P4_SHOT_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P1_SHOT_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P3_SHOT_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_COMPLETE_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_INTRO_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_MU_Stage_Prog_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_Instructions_rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P4_SHOT_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_Instructions_rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_P3_SHOT_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Hunter_and_Prey/HP_MODE_TIMEOUT_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_INTRO_CO_rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_Shot_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Instructions_rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_Shot_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Poncho_two_guys_from_chopper.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Poncho_guerillas_skinned_them.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Mac_time_to_let_ol_painless.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Poncho_remember_afghanistan.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_TIMEOUT.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Dillon_pick_up_trail_yet.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_Scoop_All.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Instructions_rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Mac_no_way_for_soldier_to_die.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_INTRO_CO_rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_Shot_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_Intro.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Dillon_another_rebel_patrol.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Dillon_should_not_have_been_here.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Dillon_operation_in_this_area.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Dillon_this_is_inhuman.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_COMPLETE.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/GB_Mode_Intro_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Green_Berets/Blain_payback_time.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_10sec_Hurry_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_2_MU_Total.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_2_Heart_Beat_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_5_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Anna_hottest_years.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_INTRO_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Dillon_boy_scout.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Poncho_under_our_noses.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_POPS_SFX_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_INTRO_CO_rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Anna_trophies_of_men.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_POPS_SFX_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Dillon_killed_by_lizard.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Mac_set_up_flairs.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_BG_7666_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_TARGET_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_POPS_SFX_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Anna_el_diablo_cazador.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_TARGET_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Mac_trippin_on_something.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Poncho_jungle_came_alive.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Dillon_guys_running_around.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Poncho_killed_a_pig.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Instructions_rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_POPS_SFX_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Instructions_rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_POPS_SFX_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_POPS_SFX_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/Dillon_two_or_three_men.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_TIMEOUT_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_INTRO_CO_rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_TARGET_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Setting_Traps/ST_Mode_COMPLETE_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_2_Thermal_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_1_MU_Total.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Modes/Raven_Mode_Undefined_2_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_5.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_10.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_7.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_8.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_2.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_1.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_3.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_6.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_4.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/development/count_9.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/LeftRightTest.ogg": {
+    "mode": 509,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Service_Escape.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Combos/Close_Call/RAVEN_Close_Call_MU_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Combos/Close_Call/RAVEN_Close_Call_MU_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Combos/Close_Call/RAVEN_Super_Close_Call_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Combos/Close_Call/RAVEN_Close_Call_MU_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Combos/Scorpio_Combo/RAVEN_Scorpio_Combo_3_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Combos/Scorpio_Combo/RAVEN_Scorpio_Combo_4_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Combos/Scorpio_Combo/RAVEN_Scorpio_Combo_5_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Combos/Scorpio_Combo/RAVEN_Scorpio_Combo_2_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Combos/Scorpio_Combo/RAVEN_Scorpio_Combo_1_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Audio_test/Predator Soundtrack - Main Title.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Audio_test/Sneak.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Audio_test/Raven_Mode_Undefined_1_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Audio_test/Raven_OOM_General_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Audio_test/Raven_ThemeModeTest.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Audio_test/Raven_HurryupTest.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Audio_test/AlienEmotions.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/Audio_test/Raven_MB_Test.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Extra Ball/Raven_OOM_Extra_Ball_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Extra Ball/OOM_Extra_BALL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Extra Ball/Raven_OOM_Extra_Ball_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Extra Ball/Raven_OOM_Extra_ball_is_lit_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Extra Ball/Raven_OOM_Extra_ball_is_lit_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_MissionCompleted_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Hunt/OOM_Jungle_Hunt_MU_INTRO.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Hunt/OOM_Jungle_Hunt_COMPLETE_MU_ALL.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Hunt/OOM_Jungle_Hunt_BG_MU_6033_ms.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Hunt/OOM_Jungle_Hunt_MU_TOTAL.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Hunt/OOM_Jungle_Hunt_RAMP_MU_All.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_CharacterAlive_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_GunCollected_SFX_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Raven_OOM_HS_All_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Raven_OOM_General_MU_Loop_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Ambush/OOM_AMBUSH_SFX_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Ambush/OOM_AMBUSH_SFX_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Ambush/OOM_AMBUSH_SFX_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Ambush/OOM_AMBUSH_SFX_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Raven_OOM_General_MU_Loop_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_AttackSurvived_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/RAVEN_SFX_Grenade_Launcher.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_MG_CO_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Weapon_CHANGE_SFX_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_Mini_Gun_CO_Rand6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Mini_Gun_selected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_GL_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SG_CO_Rand6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_Gun_CO_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_MG_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Weapon_CHANGE_SFX_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_SR_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Weapon_CHANGE_ALL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SR_CO_Rand6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_MG_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Sniper_Rifle_selected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_MG_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_Mini_Gun_CO_Rand5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_Mini_Gun_CO_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Sniper_Rifle_selected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SG_CO_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_GL_CO_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SR_CO_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Machine_gun_selected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_GL_CO_Rand6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SR_CO_Rand5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Weapon_COLLECTED_SWEEP_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_MG_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_GL_CO_Rand8.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_SG_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SG_CO_Rand7.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_GL_CO_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SR_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Hand_Gun_selected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SG_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SR_CO_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_SG_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_Mini_Gun_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_GL_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SG_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Shot_gun_selected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Drop_WEAPON_FLASH_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Machine_gun_selected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_Mini_Gun_CO_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Shot_gun_selected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Hand_Gun_selected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_MiniGun_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_Mini_Gun_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Weapon_CHANGE_SFX_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Weapon_COLLECTED_ALL_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_Gun_CO_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_GL_CO_Rand7.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SG_CO_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_GL_CO_Rand5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_GL_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_Gun_CO_Rand6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SR_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SG_CO_Rand8.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_MiniGun_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_Gun_CO_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Mini_Gun_selected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Grenade_launcher_selected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Raven_OOM_Grenade_launcher_selected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Weapon_CHANGE_SFX_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_SR_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_SG_CO_Rand5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_Gun_CO_Rand5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/You_Got_GL_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Guns and ammo/Get_Gun_CO_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ammo_collected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_Binoculars_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Skill_Shot_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Mode_Is_Lit_CO_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Careful_low_ammo_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Quick_Shoot_Jungle_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Jungle_Ready_CO_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_mega_Jackpot_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_To_boost_score__shoot_the_side_ramp_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Another_Weapon_Ready_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Your_Up_P2_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_Badge_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_S_Skill_Shot_CO.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Hoppers_Badge_is_yours_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_three_sideramps_shots_to__maximises_the_jungle_encounter_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Your_Up_P2_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Torch_collected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_SJP_Is_Lit_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_JACKPOT_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB2L_CO_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_SUPERJP_Lit_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_SUPERJP_Lit_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_SJP_CO_Count_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB2L_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Mega_jackpot_is_ready_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Mode_Is_Lit_CO_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_The_Binoculars_is_yours_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ball_SAVE_CO_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_The_map_is_yours_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_Lock_2_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Yea_Now_shot_the_jungle_for_gran_slam_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB2L_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_knife_collected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ammo_added_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_Badge_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Mega_jackpot_is_ready_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Jungle_Ready_CO_Rand_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Hoppers_Badge_collected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_SJP_Is_Lit_CO_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ball_SAVE_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Jungle_Ready_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shoot_Again_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_map_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Major_reach_your_objective.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_To_boost_score__shoot_the_side_ramp_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Jungle_Ready_CO_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB2L_CO_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_The_Torch_is_yours_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Skill_Shot_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shit_no_ammo_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Player_2_Add_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shoot_Again_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_JACKPOT_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_Hurry_SUPERJP_Lit_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_Binoculars_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Player_1_Add_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Player_1_Add_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Skill_Shot_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB2L_CO_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Binoculars_collected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Player_3_Add_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Player_4_Add_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_JACKPOT_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_SUPER_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_SJP_CO_Count_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_Lock_1_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shhhh_I_think_we_are_being_watched_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_GTTCB1L_CO_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Im_out!_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_The_knife_is_yours_CO_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Player_3_Add_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shoot_the_scorpion_ramp_three_times_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_JBB2L_MB_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Map_collected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB1L_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Collect_Med_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Your_Up_P3_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_JBB3L_MB_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shoot_the_scorpion_ramp_three_times_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_The_knife_is_yours_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_Torch_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ammo_clip_added_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ammo_collected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_JACKPOT_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shoot_the_scorpion_ramp_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Wow_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Major_cabinet_minister.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_JBB3L_MB_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_SUPER_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ammo_clip_added_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/RAVEN_OOM_MiniGun_Ready_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_SUPER_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Player_4_Add_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shoot_the_scorpion_ramp_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Collect_Med_CO_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_Hurry_SUPERJP_Lit_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Your_Up_P1_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shoot_the_scorpion_ramp_CO_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Major_transponder.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_SJP_CO_Count_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Quick_Shoot_Jungle_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Player_2_Add_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_SJP_CO_Count_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_SJP_Is_Lit_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Torch_collected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_GTTCB1L_CO_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Wooho_Now_shoot_jungle_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Careful_low_ammo_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Wow_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB1L_CO_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ball_SAVE_CO_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_GTTCB1L_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/RAVEN_OOM_MiniGun_Ready_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ammo_depleted_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Mode_Is_Lit_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ammo_added_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_SUPER_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_It_is_in_those_trees!_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB2L_CO_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Jungle_Ready_CO_Rand_7.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_OMLJBMB_MB_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_three_sideramps_shots_to__maximises_the_jungle_encounter_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Hoppers_Badge_is_yours_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_OMLJBMB_MB_CO_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_OMLJBMB_MB_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Collect_Med_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Almost_out_of_ammot_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shit_no_ammo_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_JBB1L_MB_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_JBB2L_MB_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Major_lost_a_chopper.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_knife_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Yea_Now_shot_the_jungle_for_gran_slam_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Major_in_guerilla_hands.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_JACKPOT_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_SJP_Is_Lit_CO_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Your_Up_P1_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Mode_Is_Lit_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_mega_Jackpot_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_The_Binoculars_is_yours_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Skill_Shot_CO_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_Torch_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB1L_CO_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_SJP_CO_Count_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_mega_Jackpot_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_GTTCB1L_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Your_Up_P3_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_knife_collected_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Collect_Med_CO_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_CB1L_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Watch_out!_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Your_Up_P4_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_Lock_2_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Your_Up_P4_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Jungle_Ready_CO_Rand_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_knife_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Map_collected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ammo_depleted_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_JBB1L_MB_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Shhhh_there_are_strange_sounds_coming_from_the_nest_area_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ball_SAVE_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Jungle_Ready_CO_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_Lock_1_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Hoppers_Badge_collected_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Another_Weapon_Ready_CO_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Almost_out_of_ammot_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_Lock_LIT_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_The_map_is_yours_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ill_See_You_There_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_Ball_SAVE_CO_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_The_knife_is_yours_CO_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_MB_CO_Lock_LIT_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Major_have_our_orders.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM Callouts/Raven_OOM_You_collected_the_map_CO_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_Skill_SHOT_2_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_Game_OVER_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Raven_OOM_GrandChampion_MU_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_GunCollected_SFX_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Encounters/OOM_Jungle_BG_LOOP_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Encounters/OOM_Jungle_COMPLETE_Item.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Encounters/OOM_Jungle_TOTAL.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Encounters/OOM_Jungle_RAMP.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Encounters/OOM_Jungle_RAMP_Combo.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Encounters/OOM_Jungle_INTRO_1_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Jungle Encounters/OOM_Jungle_CountDown.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Mac_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Poncho_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Anna_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Hawkins_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Mac_Rand9.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Dillon_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Dillon_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Poncho_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Dillon_Rand5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Hawkins_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Mac_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Poncho_Rand5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/MAC_Singing_LongTall.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Anna_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Dillon_Rand7.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Mac_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Soldier_COLLECT_MU_All.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Billy_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Blain_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Dillon_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Dillon_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Mac_Rand6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Mac_Rand8.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Blain_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Dillon_Rand6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Anna_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Billy_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Anna_Rand4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Poncho_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Billy_Rand5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Mac_Rand5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Mac_Rand7.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Mac_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Poncho_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Billy_Rand2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Poncho_Rand7.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Blain_Rand3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Poncho_Rand6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Collect soldiers/OOM_Pickup_Billy_Rand1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Raven_OOM_General_MU_New_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_Mystery_AWARD_1_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_GunCollected_SFX_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_Skill_Shot_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_GunCollected_SFX_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Raven_OOM_General_MU_Loop_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_CharacterDead_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_BaseDrone_SFX_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_Mystery_AWARD_2_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Raven_OOM_Attract_BG_AlanSilvestriMainTitlePredator1986_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Raven_OOM_SL_General_MU_New_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_TotalBonus_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_GunCollected_SFX_Rand_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_Ball_SAVE_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_JungleProgress_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/OOM_EOB_ItemCollected_SFX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_You_need_crew_to_start_the_Attack_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Red_Shot_FX.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_MU_DEATH_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_SoldierRevive_1_5_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_13.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_14.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_SoldierRevive_1_5_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_MU_DEATH_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_You_need_crew_to_start_the_Attack_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/RAVEN_SFX_PredatorSheild_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_Use_weapon_to_hurt_the_Hunter_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_HitPred_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_Shoot_the_Hunter_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_Yeah_you_hit_it_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/RAVEN_SFX_PredatorSheild_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_7.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/RAVEN_SFX_PredatorSheild_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_INTRO_Scream_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_9.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_Fire_weapon_to_locate_the_hunter_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_HitPred_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_HitPred_Rand_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_8.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_INTRO_MU_4507.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_HitPred_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_Fire_weapon_to_locate_the_hunter_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_INTRO_Scream_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_MU_DEATH_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_12.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_Use_weapon_to_hurt_the_Hunter_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_10.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_MU_DEATH_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_There_it_is_Shoot_it_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_Its_hurt_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_You_hit_it_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_INTRO_Scream_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_FinalHit_hide.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_HitPred_Rand_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_SoldierRevive_1_5_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_Its_hurt_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_4.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/RAVEN_SFX_PredatorSheild_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Ready_MU.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_MU_DEATH_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_There_it_is_Shoot_it_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_Yeah_you_hit_it_2.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/Raven_OOM_You_hit_it_3.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_HitPred_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Ready_Heart_Beat_Loop.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_MU_DEATH_5.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_6.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_11.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  },
+  "opt/game/audio/OOM/Predator Attacks/OOM_PredatorAttack_Move_Rand_1.ogg": {
+    "mode": 436,
+    "uid": 1000,
+    "gid": 1000,
+    "uname": "daniel",
+    "gname": "daniel"
+  }
+}
