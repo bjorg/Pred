@@ -3,7 +3,6 @@ name: Extract Audio Metadata
 on:
   push:
     branches:
-      - main
       - github-app
     paths:
       - 'new/**'

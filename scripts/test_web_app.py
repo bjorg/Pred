@@ -151,6 +151,9 @@ def test_audio_metadata_workflow():
     assert "issues:" in workflow, "audio_metadata.yml must trigger on issues events"
     assert "data/exclusions.json" in workflow, "audio_metadata.yml must stage data/exclusions.json"
     assert "ref: github-app" in workflow, "audio_metadata.yml must check out github-app branch"
+    assert "- github-app" in workflow, "audio_metadata.yml must trigger on github-app branch"
+    push_section = workflow.split("push:")[1].split("paths:")[0]
+    assert "- main" not in push_section, "audio_metadata.yml must not trigger on main branch push"
 
     # Test title extraction logic from extract_issues
     from extract_issues import extract_track_from_title
