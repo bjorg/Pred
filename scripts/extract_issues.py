@@ -14,24 +14,27 @@ import subprocess
 import urllib.request
 from pathlib import Path
 
-def fetch_issues_gh_cli(label):
+def fetch_issues_gh_cli(label=None):
     try:
         cmd = [
             "gh", "issue", "list",
-            "--label", label,
             "--state", "all",
             "--json", "id,number,title,state,updatedAt,comments,url,labels",
             "--limit", "500"
         ]
+        if label:
+            cmd.extend(["--label", label])
         result = subprocess.run(cmd, capture_output=True, text=True, check=True)
         return json.loads(result.stdout)
     except Exception as e:
         return None
 
-def fetch_issues_rest_api(label):
+def fetch_issues_rest_api(label=None):
     repo = os.environ.get("GITHUB_REPOSITORY", "bjorg/Pred")
     token = os.environ.get("GITHUB_TOKEN")
-    url = f"https://api.github.com/repos/{repo}/issues?labels={label}&state=all&per_page=100"
+    base_url = f"https://api.github.com/repos/{repo}/issues?state=all&per_page=100"
+    if label:
+        base_url += f"&labels={label}"
 
     headers = {
         "Accept": "application/vnd.github.v3+json",
@@ -40,43 +43,59 @@ def fetch_issues_rest_api(label):
     if token:
         headers["Authorization"] = f"token {token}"
 
-    try:
-        req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-            formatted = []
-            for item in data:
-                if "pull_request" in item:
-                    continue
-                label_names = [l.get("name") for l in item.get("labels", []) if isinstance(l, dict)]
-                formatted.append({
-                    "id": item.get("id"),
-                    "number": item.get("number"),
-                    "title": item.get("title"),
-                    "state": item.get("state"),
-                    "updatedAt": item.get("updated_at"),
-                    "comments": item.get("comments", 0),
-                    "url": item.get("html_url"),
-                    "labels": [{"name": n} for n in label_names]
-                })
-            return formatted
-    except Exception as e:
-        return None
+    all_items = []
+    page = 1
+    while True:
+        url = f"{base_url}&page={page}"
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                if not data or not isinstance(data, list):
+                    break
+                for item in data:
+                    if "pull_request" in item:
+                        continue
+                    label_names = [l.get("name") for l in item.get("labels", []) if isinstance(l, dict)]
+                    all_items.append({
+                        "id": item.get("id"),
+                        "number": item.get("number"),
+                        "title": item.get("title"),
+                        "state": item.get("state"),
+                        "updatedAt": item.get("updated_at"),
+                        "comments": item.get("comments", 0),
+                        "url": item.get("html_url"),
+                        "labels": [{"name": n} for n in label_names]
+                    })
+                if len(data) < 100 or page >= 5:
+                    break
+                page += 1
+        except Exception as e:
+            if page == 1:
+                return None
+            break
+    return all_items
 
 def fetch_all_issues():
-    labels = ["audio-feedback", "audio-exclude"]
-    issues_by_id = {}
+    # Attempt to fetch all issues without label restriction first
+    items = fetch_issues_gh_cli()
+    if items is None:
+        items = fetch_issues_rest_api()
 
-    for label in labels:
-        items = fetch_issues_gh_cli(label)
-        if items is None:
-            items = fetch_issues_rest_api(label)
+    # Fallback to fetching by specific labels if unfiltered fetch failed
+    if items is None:
+        labels = ["audio-feedback", "audio-exclude"]
+        issues_by_id = {}
+        for label in labels:
+            lbl_items = fetch_issues_gh_cli(label)
+            if lbl_items is None:
+                lbl_items = fetch_issues_rest_api(label)
+            if lbl_items:
+                for issue in lbl_items:
+                    issues_by_id[issue["id"]] = issue
+        return list(issues_by_id.values())
 
-        if items:
-            for issue in items:
-                issues_by_id[issue["id"]] = issue
-
-    return list(issues_by_id.values())
+    return items
 
 def extract_track_from_title(title):
     # Match bracket pattern e.g. [folder/filename.ogg] or [filename.ogg]
@@ -117,6 +136,12 @@ def main():
                 label_names.append(l)
 
         is_exclude = "audio-exclude" in label_names or title.lower().startswith("exclude:")
+        is_feedback = "audio-feedback" in label_names or title.lower().startswith("audio:")
+
+        # Ignore issues unrelated to audio exclusions or feedback
+        if not is_exclude and not is_feedback:
+            continue
+
         issue_type = "exclude" if is_exclude else "feedback"
         state = issue.get("state", "open").lower()
 

@@ -143,6 +143,23 @@ def test_upd_builder():
     assert "scripts/build_upd.py" in workflow_code, "Workflow must execute build_upd.py"
     print("  ✓ .upd package builder and release workflow verified.")
 
+def test_audio_metadata_workflow():
+    print("[8/8] Checking audio_metadata.yml and issue extraction logic...")
+    with open(".github/workflows/audio_metadata.yml", "r", encoding="utf-8") as f:
+        workflow = f.read()
+
+    assert "issues:" in workflow, "audio_metadata.yml must trigger on issues events"
+    assert "data/exclusions.json" in workflow, "audio_metadata.yml must stage data/exclusions.json"
+    assert "ref: github-app" in workflow, "audio_metadata.yml must check out github-app branch"
+
+    # Test title extraction logic from extract_issues
+    from extract_issues import extract_track_from_title
+    assert extract_track_from_title("Exclude: [Service_Up.ogg]") == "Service_Up.ogg"
+    assert extract_track_from_title("Exclude: [Modes/Green_Berets/intro.ogg]") == "Modes/Green_Berets/intro.ogg"
+    assert extract_track_from_title("Audio: [Base SFX/shoot.ogg] - Loud") == "Base SFX/shoot.ogg"
+    assert extract_track_from_title("Exclude: LeftRightTest.ogg") == "LeftRightTest.ogg"
+    print("  ✓ audio_metadata.yml configuration and issue title parsing verified.")
+
 if __name__ == "__main__":
     test_file_existence()
     test_html_structure()
@@ -151,4 +168,5 @@ if __name__ == "__main__":
     test_app_js_logic()
     test_design_doc_requirements()
     test_upd_builder()
+    test_audio_metadata_workflow()
     print("\nAll web app and release tests PASSED successfully!")

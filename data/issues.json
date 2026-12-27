@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "id": 7314022314,
+    "number": 4,
+    "title": "Exclude: [Service_Up.ogg]",
+    "track": "Service_Up.ogg",
+    "type": "exclude",
+    "state": "open",
+    "updatedAt": "2026-12-27T17:24:40Z",
+    "comments": 0,
+    "url": "https://github.com/bjorg/Pred/issues/4"
+  },
+  {
+    "id": 7314020962,
+    "number": 3,
+    "title": "Exclude: [Service_Down.ogg]",
+    "track": "Service_Down.ogg",
+    "type": "exclude",
+    "state": "open",
+    "updatedAt": "2026-12-27T17:24:35Z",
+    "comments": 0,
+    "url": "https://github.com/bjorg/Pred/issues/3"
+  },
+  {
+    "id": 7314019256,
+    "number": 2,
+    "title": "Exclude: [Service_Confirm.ogg]",
+    "track": "Service_Confirm.ogg",
+    "type": "exclude",
+    "state": "open",
+    "updatedAt": "2026-12-27T17:24:28Z",
+    "comments": 0,
+    "url": "https://github.com/bjorg/Pred/issues/2"
+  },
+  {
+    "id": 7314017061,
+    "number": 1,
+    "title": "Exclude: [LeftRightTest.ogg]",
+    "track": "LeftRightTest.ogg",
+    "type": "exclude",
+    "state": "open",
+    "updatedAt": "2026-12-27T17:24:19Z",
+    "comments": 0,
+    "url": "https://github.com/bjorg/Pred/issues/1"
+  }
+]

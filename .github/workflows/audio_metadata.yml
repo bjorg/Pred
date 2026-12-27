@@ -10,6 +10,15 @@ on:
       - 'original/**'
       - 'scripts/**'
       - '.github/workflows/audio_metadata.yml'
+  issues:
+    types:
+      - opened
+      - edited
+      - deleted
+      - closed
+      - reopened
+      - labeled
+      - unlabeled
   workflow_dispatch:
 
 jobs:
@@ -22,6 +31,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: github-app
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -39,10 +50,10 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add data/metadata.json data/issues.json
+          git add data/metadata.json data/issues.json data/exclusions.json
           if git diff --staged --quiet; then
             echo "No changes in audio metadata or issues."
           else
             git commit -m "chore: update audio metadata and issues [skip ci]"
-            git push
+            git push origin github-app
           fi
