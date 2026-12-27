@@ -38,12 +38,12 @@ The metadata is automatically refreshed via GitHub Action whenever new audio fil
 
 The application manages two types of extended state using a combination of GitHub and local browser storage. Because this is a static site, actions that modify global state require the user to interact with GitHub.
 
-**Authentication Reminder:** Before making the "Good Enough" or "Add Note" actions available, the UI prompts the user to confirm they are logged into GitHub, as these actions rely on opening GitHub pull requests or issues. This confirmation is remembered in local browser storage with a timestamp and is only required as often as GitHub expires their standard login session cookie (14 days). During this 14-day window, the user is not prompted again.
+**Authentication Reminder:** Before making the "Exclude" or "Add Note" actions available, the UI prompts the user to confirm they are logged into GitHub, as these actions rely on opening GitHub pull requests or issues. This confirmation is remembered in local browser storage with a timestamp and is only required as often as GitHub expires their standard login session cookie (14 days). During this 14-day window, the user is not prompted again.
 
-### 1. "Good Enough" (Exclusions)
-Users can mark an original file as "Good Enough" to indicate it does not need a remaster.
+### 1. "Excluded" (Exclusions)
+Users can mark an original file as "Excluded" to indicate it does not need a remaster.
 *   **Storage:** This global state is stored in a static file (e.g., `data/exclusions.json`).
-*   **Action:** Clicking a "Good Enough" button in the app opens a new browser tab with a pre-filled GitHub Pull Request to add the file to the exclusions list.
+*   **Action:** Clicking a "Exclude" button in the app opens a new browser tab with a pre-filled GitHub Pull Request to add the file to the exclusions list.
 *   **Undo Action:** The UI must provide a way to undo this action, allowing the user to open a PR to remove the file from the exclusions list if they change their mind.
 *   **Display:** Excluded files display a badge (e.g., "Original Retained") in the Remaster column instead of an empty indicator, and they count toward the total completion progress in the overview.
 

@@ -296,7 +296,7 @@
         : `<span class="count-badge remastered zero">—</span>`;
 
       const excludedBadge = excludedCount > 0
-        ? `<span class="count-badge" style="background: rgba(14, 165, 233, 0.15); color: #38bdf8;" title="Good Enough / Excluded">🛡️ ${excludedCount}</span>`
+        ? `<span class="count-badge" style="background: rgba(14, 165, 233, 0.15); color: #38bdf8;" title="Excluded">🛡️ ${excludedCount}</span>`
         : '';
 
       const unreadIndicator = folderHasUnread
@@ -445,8 +445,8 @@
         } else if (item.isExcluded) {
           remasterCell = `
             <div class="meta-content">
-              <span class="badge-retained" title="Original file retained as Good Enough">🛡️ Original Retained</span>
-              <button class="action-btn undo-btn" data-action="undo-exclusion" data-track="${item.relPath}" title="Undo Good Enough: Open PR to remove from exclusions">
+              <span class="badge-retained" title="Original file marked as Excluded">🛡️ Original Retained</span>
+              <button class="action-btn undo-btn" data-action="undo-exclusion" data-track="${item.relPath}" title="Undo Excluded: Open PR to remove from exclusions">
                 Undo
               </button>
             </div>
@@ -455,8 +455,8 @@
           remasterCell = `
             <div class="meta-content">
               <span class="empty-cell">—</span>
-              <button class="action-btn exclude-btn" data-action="exclude" data-track="${item.relPath}" title="Mark as Good Enough: Open PR to retain original audio">
-                Good Enough
+              <button class="action-btn exclude-btn" data-action="exclude" data-track="${item.relPath}" title="Mark as Excluded: Open PR to retain original audio">
+                Exclude
               </button>
             </div>
           `;
@@ -566,7 +566,7 @@
       });
     });
 
-    // Delegate Good Enough, Undo, and Note actions
+    // Delegate Exclude, Undo, and Note actions
     sectionsContainer.querySelectorAll('[data-action]').forEach(el => {
       el.addEventListener('click', (e) => {
         const action = el.getAttribute('data-action');
@@ -598,11 +598,11 @@
    * Action Handlers with 14-Day Login Confirmation Cadence
    */
   function handleExcludeAction(track) {
-    requireGitHubAuth('submitting a Pull Request to mark this file as Good Enough', () => {
+    requireGitHubAuth('submitting a Pull Request to mark this file as Excluded', () => {
       // Guide user to add track to exclusions.json on GitHub
       const editUrl = `https://github.com/${GITHUB_REPO}/edit/${GITHUB_BRANCH}/data/exclusions.json`;
-      const prInstruction = `Add "${track}" to data/exclusions.json to mark it as Good Enough.`;
-      
+      const prInstruction = `Add "${track}" to data/exclusions.json to mark it as Excluded.`;
+
       try {
         navigator.clipboard.writeText(`"${track}"`);
       } catch (err) {}
