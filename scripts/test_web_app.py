@@ -10,14 +10,22 @@ import re
 from pathlib import Path
 
 def test_file_existence():
-    print("[1/5] Checking file existence...")
-    required_files = ["index.html", "styles.css", "app.js", "data/metadata.json"]
+    print("[1/6] Checking file existence...")
+    required_files = [
+        "index.html",
+        "styles.css",
+        "app.js",
+        "data/metadata.json",
+        "data/exclusions.json",
+        "data/issues.json",
+        "scripts/extract_issues.py"
+    ]
     for f in required_files:
         assert os.path.exists(f), f"Required file missing: {f}"
     print("  ✓ All required files exist.")
 
 def test_html_structure():
-    print("[2/5] Checking index.html structure...")
+    print("[2/6] Checking index.html structure...")
     with open("index.html", "r", encoding="utf-8") as f:
         html = f.read()
 
@@ -26,10 +34,12 @@ def test_html_structure():
     assert "overview-container" in html, "index.html must contain overview container"
     assert "sections-container" in html, "index.html must contain sections container"
     assert "search-input" in html, "index.html must contain search input"
+    assert "github-auth-modal" in html, "index.html must contain github-auth-modal"
+    assert "auth-status-chip" in html, "index.html must contain auth-status-chip"
     print("  ✓ index.html structure verified.")
 
 def test_css_requirements():
-    print("[3/5] Checking styles.css requirements...")
+    print("[3/6] Checking styles.css requirements...")
     with open("styles.css", "r", encoding="utf-8") as f:
         css = f.read()
 
@@ -40,6 +50,10 @@ def test_css_requirements():
     # Verify play and stop button styles
     assert ".audio-btn" in css, "Audio button class must be styled"
     assert "is-playing" in css, "Playing state must be styled"
+    # Verify state management styles
+    assert ".badge-retained" in css, "Badge retained class must be styled"
+    assert ".modal-backdrop" in css, "Modal backdrop must be styled"
+    assert ".unread-dot" in css, "Unread dot must be styled"
     print("  ✓ styles.css requirements verified.")
 
 def test_metadata_consistency():
@@ -81,7 +95,15 @@ def test_app_js_logic():
     assert "localStorage" in js, "app.js must utilize localStorage"
     assert "pred_audio_section_collapse_state" in js, "app.js must use collapse state storage key"
     assert "getStoredCollapseState" in js, "app.js must implement getStoredCollapseState"
-    print("  ✓ app.js implementation logic and localStorage persistence verified.")
+    # State management & 14-day session cadence
+    assert "pred_github_auth_confirmed_at" in js, "app.js must use auth confirmation storage key"
+    assert "14 * 24 * 60 * 60 * 1000" in js or "1209600000" in js, "app.js must use 14-day expiry"
+    assert "isGitHubAuthConfirmed" in js, "app.js must check 14-day GitHub auth confirmation"
+    assert "handleExcludeAction" in js, "app.js must implement handleExcludeAction"
+    assert "handleUndoExclusionAction" in js, "app.js must implement handleUndoExclusionAction"
+    assert "handleAddNoteAction" in js, "app.js must implement handleAddNoteAction"
+    assert "markNoteAsSeen" in js, "app.js must implement markNoteAsSeen"
+    print("  ✓ app.js implementation logic and state management verified.")
 
 def test_design_doc_requirements():
     print("[6/6] Checking Design.md requirements...")
@@ -90,6 +112,7 @@ def test_design_doc_requirements():
 
     assert "local browser storage" in doc, "Design.md must mention local browser storage"
     assert "collapsed/expanded state" in doc or "collapse" in doc, "Design.md must specify collapse state persistence"
+    assert "14 days" in doc or "cookie" in doc, "Design.md must mention cookie expiration cadence"
     print("  ✓ Design.md updated specifications verified.")
 
 if __name__ == "__main__":

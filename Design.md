@@ -33,3 +33,24 @@ The title of each section should have an option to collapse it so that its table
 ## Actions
 
 The metadata is automatically refreshed via GitHub Action whenever new audio files are committed. The metadata includes the duration, bitrate, and byte size of each audio file. 
+
+## State Management
+
+The application manages two types of extended state using a combination of GitHub and local browser storage. Because this is a static site, actions that modify global state require the user to interact with GitHub.
+
+**Authentication Reminder:** Before making the "Good Enough" or "Add Note" actions available, the UI prompts the user to confirm they are logged into GitHub, as these actions rely on opening GitHub pull requests or issues. This confirmation is remembered in local browser storage with a timestamp and is only required as often as GitHub expires their standard login session cookie (14 days). During this 14-day window, the user is not prompted again.
+
+### 1. "Good Enough" (Exclusions)
+Users can mark an original file as "Good Enough" to indicate it does not need a remaster.
+*   **Storage:** This global state is stored in a static file (e.g., `data/exclusions.json`).
+*   **Action:** Clicking a "Good Enough" button in the app opens a new browser tab with a pre-filled GitHub Pull Request to add the file to the exclusions list.
+*   **Undo Action:** The UI must provide a way to undo this action, allowing the user to open a PR to remove the file from the exclusions list if they change their mind.
+*   **Display:** Excluded files display a badge (e.g., "Original Retained") in the Remaster column instead of an empty indicator, and they count toward the total completion progress in the overview.
+
+### 2. Audio Notes & Feedback
+Users can attach notes or feedback to specific audio files leveraging GitHub Issues.
+*   **Action:** Clicking an "Add Note" button opens a new tab to create a GitHub Issue with a pre-filled title (e.g., `Audio: [filename.ogg]`) and a specific label (e.g., `audio-feedback`).
+*   **Global State (Action-Baked):** A GitHub Action periodically fetches all open/closed issues with the `audio-feedback` label and compiles them into a static `data/issues.json` file. This avoids runtime API rate limits for unauthenticated visitors.
+*   **Display:** The UI maps these issues to the corresponding audio file rows. It displays a note count and indicates if the issue is resolved (closed on GitHub).
+*   **Local Unread State:** The app uses local browser storage to save a map of Issue IDs to their last-seen timestamps. When `data/issues.json` is loaded, the app compares the issue's last update time against the local storage timestamp. New or updated issues trigger an "Unread Note" indicator on the row, which bubbles up to the folder navigation links at the top of the page. Clicking the note marks it as read in local storage.
+ 

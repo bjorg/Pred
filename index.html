@@ -20,6 +20,11 @@
           </h1>
           <p>Incremental audio remastering catalog &amp; in-browser comparison tool</p>
         </div>
+        <div id="auth-status-chip" class="auth-chip" title="GitHub Login Confirmation Status">
+          <span id="auth-dot" class="auth-dot"></span>
+          <span id="auth-status-text">GitHub: Login Not Confirmed</span>
+          <button id="auth-recheck-btn" class="auth-recheck-btn">Confirm Login</button>
+        </div>
       </div>
     </header>
 
@@ -77,6 +82,27 @@
       <polyline points="18 15 12 9 6 15"></polyline>
     </svg>
   </button>
+
+  <!-- GitHub Login Confirmation Modal -->
+  <div id="github-auth-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">GitHub Login Confirmation</h3>
+        <button id="modal-close-btn" class="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>You are about to perform an action on GitHub (<span id="modal-action-desc">submitting feedback or updating file exclusions</span>).</p>
+        <p class="modal-sub">Please make sure you are currently logged into your GitHub account in this browser.</p>
+        <div class="modal-note">
+          ℹ️ Your confirmation will be remembered in this browser for <strong>14 days</strong> (matching GitHub's session cookie duration) so you won't be prompted repeatedly.
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="modal-cancel-btn" class="btn-secondary">Cancel</button>
+        <button id="modal-confirm-btn" class="btn-primary">I am Logged In (Continue)</button>
+      </div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>
