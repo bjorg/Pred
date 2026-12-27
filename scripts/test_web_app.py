@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 def test_file_existence():
-    print("[1/6] Checking file existence...")
+    print("[1/7] Checking file existence...")
     required_files = [
         "index.html",
         "styles.css",
@@ -18,7 +18,9 @@ def test_file_existence():
         "data/metadata.json",
         "data/exclusions.json",
         "data/issues.json",
-        "scripts/extract_issues.py"
+        "scripts/extract_issues.py",
+        "scripts/build_upd.py",
+        ".github/workflows/release_upd.yml"
     ]
     for f in required_files:
         assert os.path.exists(f), f"Required file missing: {f}"
@@ -113,7 +115,7 @@ def test_app_js_logic():
     print("  ✓ app.js and extract_issues.py issue-based exclusion logic verified.")
 
 def test_design_doc_requirements():
-    print("[6/6] Checking Design.md requirements...")
+    print("[6/7] Checking Design.md requirements...")
     with open("Design.md", "r", encoding="utf-8") as f:
         doc = f.read()
 
@@ -122,6 +124,25 @@ def test_design_doc_requirements():
     assert "14 days" in doc or "cookie" in doc, "Design.md must mention cookie expiration cadence"
     print("  ✓ Design.md updated specifications verified.")
 
+def test_upd_builder():
+    print("[7/7] Checking .upd package builder and release workflow...")
+    # Verify build_upd.py script requirements
+    with open("scripts/build_upd.py", "r", encoding="utf-8") as f:
+        build_code = f.read()
+
+    assert "pbpp_predator_audio" in build_code, "build_upd.py must use pbpp_predator_audio prefix"
+    assert "%Y%m%d%H%M%S" in build_code, "build_upd.py must use yyyyMMddHHmmss timestamp format"
+    assert "allowed-audio.json" in build_code, "build_upd.py must reference allowed-audio.json"
+
+    # Verify release_upd.yml workflow
+    with open(".github/workflows/release_upd.yml", "r", encoding="utf-8") as f:
+        workflow_code = f.read()
+
+    assert "branches:" in workflow_code and "- main" in workflow_code, "Workflow must trigger on main branch"
+    assert "gh release create" in workflow_code, "Workflow must create GitHub release"
+    assert "scripts/build_upd.py" in workflow_code, "Workflow must execute build_upd.py"
+    print("  ✓ .upd package builder and release workflow verified.")
+
 if __name__ == "__main__":
     test_file_existence()
     test_html_structure()
@@ -129,4 +150,5 @@ if __name__ == "__main__":
     test_metadata_consistency()
     test_app_js_logic()
     test_design_doc_requirements()
-    print("\nAll web app tests PASSED successfully!")
+    test_upd_builder()
+    print("\nAll web app and release tests PASSED successfully!")
