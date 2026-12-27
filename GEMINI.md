@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-`Pred` is an audio asset management repository and sound library designed for a custom **Predator**-themed pinball machine. The project is an extensive custom re-theme and software modernization of a classic **Gottlieb Raven (System 80B, 1986)** pinball machine by Steve Bjorg (`bjorg`).
+`Pred` is an audio asset management repository and sound library designed for a custom **Predator**-themed pinball machine. The project is an extensive custom re-theme and software modernization of a classic **PinballBrothers** pinball machine.
 
 The sound library targets deployment onto the pinball machine's embedded Linux operating system at the standard runtime path:
 ```
