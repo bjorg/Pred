@@ -70,7 +70,7 @@ def test_metadata_consistency():
     print(f"  ✓ {len(all_keys)} tracks verified ({len(new_tracks)} remastered).")
 
 def test_app_js_logic():
-    print("[5/5] Checking app.js requirements...")
+    print("[5/6] Checking app.js requirements...")
     with open("app.js", "r", encoding="utf-8") as f:
         js = f.read()
 
@@ -78,7 +78,19 @@ def test_app_js_logic():
     assert "STOP_ICON" in js, "app.js must define stop sign icon"
     assert "stopAudio" in js, "app.js must define stopAudio function for single playback"
     assert "col-filename" in js and "col-original" in js and "col-remaster" in js, "Table columns must match Design.md"
-    print("  ✓ app.js implementation logic verified.")
+    assert "localStorage" in js, "app.js must utilize localStorage"
+    assert "pred_audio_section_collapse_state" in js, "app.js must use collapse state storage key"
+    assert "getStoredCollapseState" in js, "app.js must implement getStoredCollapseState"
+    print("  ✓ app.js implementation logic and localStorage persistence verified.")
+
+def test_design_doc_requirements():
+    print("[6/6] Checking Design.md requirements...")
+    with open("Design.md", "r", encoding="utf-8") as f:
+        doc = f.read()
+
+    assert "local browser storage" in doc, "Design.md must mention local browser storage"
+    assert "collapsed/expanded state" in doc or "collapse" in doc, "Design.md must specify collapse state persistence"
+    print("  ✓ Design.md updated specifications verified.")
 
 if __name__ == "__main__":
     test_file_existence()
@@ -86,4 +98,5 @@ if __name__ == "__main__":
     test_css_requirements()
     test_metadata_consistency()
     test_app_js_logic()
+    test_design_doc_requirements()
     print("\nAll web app tests PASSED successfully!")

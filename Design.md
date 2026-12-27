@@ -21,7 +21,7 @@ The contents of the table cells should never wrap.
 
 The play icon acts as a button to play the corresponding .ogg file in the browser without navigating away. While a file plays, the corresponding play icon changes to a stop sign. Only one file can be played at any given point in time. Playing another file while one is already plays immediately stops the current playback, changes the icon back, and starts the playback of the most recently pressed play icon.
 
-The title of each section should have an option to collapse it so that its table is hidden until clicked again.
+The title of each section should have an option to collapse it so that its table is hidden until clicked again. The collapsed/expanded state of each section is remembered across reloads using local browser storage.
 
 ## Folders
 

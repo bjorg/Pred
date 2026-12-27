@@ -6,11 +6,15 @@
 (function () {
   'use strict';
 
+  // Constants & Storage
+  const STORAGE_KEY_COLLAPSE = 'pred_audio_section_collapse_state';
+
   // State
   let metadataList = [];
   let processedData = null;
   let currentAudio = null;
   let currentBtn = null;
+  let isSearching = false;
 
   // DOM Elements
   const overviewContainer = document.getElementById('overview-container');
@@ -28,6 +32,33 @@
   const PLAY_ICON = `<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>`;
   const STOP_ICON = `<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M7.86 2h8.28L22 7.86v8.28L16.14 22H7.86L2 16.14V7.86L7.86 2zM16 16V8H8v8h8z"/></svg>`;
   const CHEVRON_ICON = `<svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>`;
+
+  /**
+   * LocalStorage helpers for persisting section collapse state
+   */
+  function getStoredCollapseState() {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY_COLLAPSE);
+      return saved ? JSON.parse(saved) : {};
+    } catch (e) {
+      console.warn('Could not read collapse state from localStorage:', e);
+      return {};
+    }
+  }
+
+  function saveStoredCollapseState(state) {
+    try {
+      localStorage.setItem(STORAGE_KEY_COLLAPSE, JSON.stringify(state));
+    } catch (e) {
+      console.warn('Could not save collapse state to localStorage:', e);
+    }
+  }
+
+  function setSectionCollapse(folderKey, isOpen) {
+    const state = getStoredCollapseState();
+    state[folderKey] = isOpen;
+    saveStoredCollapseState(state);
+  }
 
   /**
    * Format bytes to human readable format
@@ -211,6 +242,7 @@
    * Render all folder sections and audio comparison tables
    */
   function renderSections(processed) {
+    const collapseState = getStoredCollapseState();
     let sectionsHtml = '';
 
     for (const folder of processed.sortedFolders) {
@@ -219,6 +251,10 @@
       const remasteredCount = items.filter(i => i.remaster !== null).length;
       const anchorId = getFolderAnchorId(folder);
       const folderTitle = getFolderName(folder);
+
+      // Restore collapse state: default to open unless explicitly false in storage
+      const isOpen = collapseState[folder] !== undefined ? collapseState[folder] : true;
+      const openAttr = isOpen ? 'open' : '';
 
       const statClass = remasteredCount > 0 ? 'folder-stat remastered-active' : 'folder-stat';
 
@@ -279,7 +315,7 @@
 
       sectionsHtml += `
         <section id="${anchorId}" class="folder-section" data-folder="${folder.toLowerCase()}">
-          <details open>
+          <details ${openAttr} data-folder="${folder}">
             <summary class="folder-summary">
               <div class="folder-title-group">
                 ${CHEVRON_ICON}
@@ -310,6 +346,17 @@
     }
 
     sectionsContainer.innerHTML = sectionsHtml;
+
+    // Attach toggle listeners on each details element to persist collapse state
+    sectionsContainer.querySelectorAll('details').forEach(details => {
+      details.addEventListener('toggle', () => {
+        if (isSearching) return; // Do not overwrite stored preferences during search filtering
+        const folder = details.getAttribute('data-folder');
+        if (folder) {
+          setSectionCollapse(folder, details.open);
+        }
+      });
+    });
 
     // Attach click listeners to all audio play buttons using delegation
     sectionsContainer.querySelectorAll('.audio-btn').forEach(btn => {
@@ -417,19 +464,29 @@
    */
   function handleSearch(query) {
     const q = query.trim().toLowerCase();
+    isSearching = q.length > 0;
     const sections = sectionsContainer.querySelectorAll('.folder-section');
+
+    if (!q) {
+      // Restore user-saved collapse state when search query is cleared
+      const state = getStoredCollapseState();
+      for (const section of sections) {
+        section.style.display = '';
+        const details = section.querySelector('details');
+        const folder = details?.getAttribute('data-folder');
+        if (details && folder) {
+          details.open = state[folder] !== undefined ? state[folder] : true;
+        }
+        const rows = section.querySelectorAll('tbody tr');
+        for (const row of rows) row.style.display = '';
+      }
+      return;
+    }
 
     for (const section of sections) {
       const folderName = section.getAttribute('data-folder');
       const rows = section.querySelectorAll('tbody tr');
       let visibleRowsCount = 0;
-
-      if (!q) {
-        // Show everything
-        for (const row of rows) row.style.display = '';
-        section.style.display = '';
-        continue;
-      }
 
       const folderMatches = folderName.includes(q);
 
@@ -446,7 +503,7 @@
       if (visibleRowsCount > 0) {
         section.style.display = '';
         const details = section.querySelector('details');
-        if (details) details.open = true; // Auto-expand matching sections
+        if (details) details.open = true; // Auto-expand matching sections during search
       } else {
         section.style.display = 'none';
       }
@@ -458,13 +515,25 @@
    */
   if (btnExpandAll) {
     btnExpandAll.addEventListener('click', () => {
-      sectionsContainer.querySelectorAll('details').forEach(d => d.open = true);
+      const state = getStoredCollapseState();
+      sectionsContainer.querySelectorAll('details').forEach(d => {
+        d.open = true;
+        const folder = d.getAttribute('data-folder');
+        if (folder) state[folder] = true;
+      });
+      saveStoredCollapseState(state);
     });
   }
 
   if (btnCollapseAll) {
     btnCollapseAll.addEventListener('click', () => {
-      sectionsContainer.querySelectorAll('details').forEach(d => d.open = false);
+      const state = getStoredCollapseState();
+      sectionsContainer.querySelectorAll('details').forEach(d => {
+        d.open = false;
+        const folder = d.getAttribute('data-folder');
+        if (folder) state[folder] = false;
+      });
+      saveStoredCollapseState(state);
     });
   }
 
