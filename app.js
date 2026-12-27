@@ -12,7 +12,7 @@
   const STORAGE_KEY_NOTES_SEEN = 'pred_audio_notes_seen';
   const GITHUB_SESSION_EXPIRY_MS = 14 * 24 * 60 * 60 * 1000; // 14 days
   const GITHUB_REPO = 'bjorg/Pred';
-  const GITHUB_BRANCH = 'main';
+  const GITHUB_BRANCH = 'github-app';
 
   // State
   let metadataList = [];

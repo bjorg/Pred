@@ -99,6 +99,7 @@ def test_app_js_logic():
     assert "pred_github_auth_confirmed_at" in js, "app.js must use auth confirmation storage key"
     assert "14 * 24 * 60 * 60 * 1000" in js or "1209600000" in js, "app.js must use 14-day expiry"
     assert "isGitHubAuthConfirmed" in js, "app.js must check 14-day GitHub auth confirmation"
+    assert "GITHUB_BRANCH = 'github-app'" in js or "GITHUB_BRANCH = \"github-app\"" in js, "app.js must target github-app branch"
     assert "handleExcludeAction" in js, "app.js must implement handleExcludeAction"
     assert "handleUndoExclusionAction" in js, "app.js must implement handleUndoExclusionAction"
     assert "handleAddNoteAction" in js, "app.js must implement handleAddNoteAction"
