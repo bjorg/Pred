@@ -144,7 +144,7 @@ def build_upd_package(audio_dir, allowed_json_path, output_dir, prefix="pbpp_pre
 def main():
     parser = argparse.ArgumentParser(description="Build Predator pinball .upd audio package.")
     parser.add_argument("--audio-dir", default="new/opt/game/audio", help="Directory containing audio files to package")
-    parser.add_argument("--allowed", default="Predator-Audio-Creator-v1.1/allowed-audio.json", help="Path to allowed-audio.json")
+    parser.add_argument("--allowed", default="data/allowed-audio.json", help="Path to allowed-audio.json")
     parser.add_argument("--output-dir", default="output", help="Directory to store built package")
     parser.add_argument("--prefix", default="pbpp_predator_audio", help="Package filename prefix")
     parser.add_argument("--timestamp", default=None, help="Explicit yyyyMMddHHmmss timestamp (default: auto-generate UTC)")

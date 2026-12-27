@@ -7,7 +7,7 @@ on:
     paths:
       - 'new/**'
       - 'original/**'
-      - 'Predator-Audio-Creator-v1.1/**'
+      - 'data/allowed-audio.json'
       - 'scripts/build_upd.py'
       - '.github/workflows/release_upd.yml'
   workflow_dispatch:
@@ -32,7 +32,7 @@ jobs:
         run: |
           python scripts/build_upd.py \
             --audio-dir new/opt/game/audio \
-            --allowed Predator-Audio-Creator-v1.1/allowed-audio.json \
+            --allowed data/allowed-audio.json \
             --output-dir output
 
       - name: Create GitHub Release
